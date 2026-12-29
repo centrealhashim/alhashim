@@ -36,7 +36,7 @@
   <!-- Connexion -->
   <section class="ad-card ad-login" id="adLogin">
     <h1>Connexion</h1>
-    <p class="ad-muted">Espace réservé à l'équipe du centre.</p>
+    <p class="ad-muted">Espace réservé à l'équipe de l’atelier.</p>
     <form id="adLoginForm" novalidate>
       <div class="fld"><label for="adUser">Identifiant</label><input id="adUser" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="20"></div>
       <div class="fld"><label for="adPass">Mot de passe</label><div class="ad-pw"><input id="adPass" type="password" autocomplete="current-password" required><button type="button" id="adEye">Voir</button></div></div>
@@ -89,7 +89,7 @@
           <div class="fld full"><label for="f_titre">Titre <span class="req">*</span></label><input id="f_titre" name="titre" maxlength="120" required><span class="err"></span></div>
           <div class="fld"><label for="f_date">Date <span class="req">*</span></label><input id="f_date" name="date" type="date" required><span class="err"></span></div>
           <div class="fld"><label for="f_cat">Catégorie <span class="req">*</span></label>
-            <select id="f_cat" name="categorie" required><option value="annonces">Annonces</option><option value="evenements">Événements</option><option value="vie">Vie du centre</option></select><span class="err"></span></div>
+            <select id="f_cat" name="categorie" required><option value="annonces">Annonces</option><option value="evenements">Événements</option><option value="vie">Vie de l’atelier</option></select><span class="err"></span></div>
           <div class="fld full"><label for="f_contenu">Texte complet <span class="req">*</span> <span class="opt">(un retour à la ligne = un nouveau paragraphe)</span></label><textarea id="f_contenu" name="contenu" maxlength="4000" rows="9" required></textarea><span class="err"></span></div>
           <div class="fld full"><label>Photo <span class="opt">(facultatif)</span></label>
             <div class="ad-photo"><div class="ad-pv" id="adPv">Aucune photo</div>
@@ -115,7 +115,7 @@
         <label class="btn btn-royal ad-up" for="adFile">+ Ajouter des photos</label>
         <input type="file" id="adFile" accept="image/*" multiple hidden>
       </div>
-      <p class="ad-muted">Les nouvelles photos s'affichent en premier sur la page "Vie au centre". Elles sont réduites automatiquement avant l'envoi.</p>
+      <p class="ad-muted">Les nouvelles photos s'affichent en premier sur la page "Vie à l’atelier". Elles sont réduites automatiquement avant l'envoi.</p>
       <p class="ad-prog" id="adGalProg" hidden></p>
       <p class="ad-muted" id="adGalState">Chargement...</p>
       <div class="ad-galgrid" id="adGalGrid"></div>

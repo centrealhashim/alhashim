@@ -1017,3 +1017,11 @@ body.ad-lock { overflow: hidden; }
   .ad-msg summary { grid-template-columns: 42px minmax(0, 1fr) auto; }
   .ad-av { width: 42px; height: 42px; }
 }
+
+/* Badge Ouvert / Fermé */
+.open-badge { display: inline-flex; align-items: center; gap: 10px; margin: 6px 0 10px; padding: 7px 16px; border-radius: 999px; background: rgba(200, 40, 40, .1); color: #a11d1d; transition: background .4s, color .4s; }
+.open-badge[hidden] { display: none; }
+.open-badge .dot { width: 10px; height: 10px; border-radius: 50%; background: currentColor; animation: openPulse 1.8s ease-out infinite; }
+.open-badge.is-open { background: rgba(20, 140, 80, .12); color: #0f7a45; }
+@keyframes openPulse { 0% { box-shadow: 0 0 0 0 currentColor; } 100% { box-shadow: 0 0 0 9px transparent; } }
+@media (prefers-reduced-motion: reduce) { .open-badge .dot { animation: none; } }

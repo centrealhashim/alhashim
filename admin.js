@@ -10,7 +10,7 @@ var ALH_ADMIN_ENDPOINT = "https://script.google.com/macros/s/AKfycbyvtG1OFTSaOj5
   var DEMO = !/^https:\/\//i.test(ALH_ADMIN_ENDPOINT);
   var TOKEN_KEY = 'alh_admin_tok';
   var ICONS = { annonces: '📢', evenements: '🎉', vie: '🏫' };
-  var CATS = { annonces: 'Annonces', evenements: 'Événements', vie: 'Vie du centre' };
+  var CATS = { annonces: 'Annonces', evenements: 'Événements', vie: 'Vie de l’atelier' };
 
   function $(id) { return document.getElementById(id); }
   var loginBox = $('adLogin'), loginForm = $('adLoginForm'), loginErr = $('adLoginErr'), loginBtn = $('adLoginBtn');
@@ -337,12 +337,12 @@ var ALH_ADMIN_ENDPOINT = "https://script.google.com/macros/s/AKfycbyvtG1OFTSaOj5
 
   /* ---------- Donnees de demonstration (inscriptions, messages, galerie) ---------- */
   var demoIns = [
-    { row: 3, date: '2026-12-18 14:20', type: 'Nouvelle inscription', nom: 'DEMO', prenom: 'Aminata', naissance: '2014-05-12', sexe: 'Fille', metier: 'Couture', parent: 'Parent Démo', tel: '97 00 00 01', wa: '97 00 00 01', email: 'parent@exemple.com', message: 'Peut-on visiter le centre ?', lang: 'fr', statut: 'Nouveau' },
+    { row: 3, date: '2026-12-18 14:20', type: 'Nouvelle inscription', nom: 'DEMO', prenom: 'Aminata', naissance: '2014-05-12', sexe: 'Fille', metier: 'Couture', parent: 'Parent Démo', tel: '97 00 00 01', wa: '97 00 00 01', email: 'parent@exemple.com', message: 'Peut-on visiter l’atelier ?', lang: 'fr', statut: 'Nouveau' },
     { row: 2, date: '2026-12-17 09:05', type: 'Réinscription', nom: 'EXEMPLE', prenom: 'Ibrahim', naissance: '2012-09-03', sexe: 'Garçon', metier: 'Électricité et solaire', parent: 'Autre Parent', tel: '96 00 00 02', wa: '', email: '', message: '', lang: 'fr', statut: 'Traité' }
   ];
   var demoMsg = [
     { row: 3, date: '2026-12-18 16:40', nom: 'Visiteur Démo', contact: 'visiteur@exemple.com', sujet: 'Formations', message: 'Quels sont les horaires des cours ?', lang: 'fr', statut: 'Nouveau' },
-    { row: 2, date: '2026-12-16 11:10', nom: 'Autre Démo', contact: '95 00 00 03', sujet: 'Visite du centre', message: 'Je voudrais passer samedi.', lang: 'fr', statut: 'Traité' }
+    { row: 2, date: '2026-12-16 11:10', nom: 'Autre Démo', contact: '95 00 00 03', sujet: 'Visite de l’atelier', message: 'Je voudrais passer samedi.', lang: 'fr', statut: 'Traité' }
   ];
   var demoGal = [];
   function demoMore(action, d, resolve) {

@@ -1,6 +1,6 @@
 /* AL-HASHIM - actualites.js : textes FR / EN / AR et lecture des actualités depuis un Google Sheet
 
-   GOOGLE SHEET (compte du centre) - 1re ligne = en-têtes EXACTS, dans cet ordre :
+   GOOGLE SHEET (compte de l’atelier) - 1re ligne = en-têtes EXACTS, dans cet ordre :
      id | date | categorie | titre | resume | contenu | image | une | publie
    - date      : AAAA-MM-JJ (ex. 2026-12-20)
    - categorie : annonces, evenements ou vie
@@ -18,13 +18,13 @@ var ALH_NEWS_CSV = "";
 
 ALH.i18n.extend({
   "fr": {
-    "nw_meta_title": "Actualités - AL HASHIM, les nouvelles du centre à Djougou",
-    "nw_hero_t": "Les nouvelles du centre",
+    "nw_meta_title": "Actualités - AL HASHIM, les nouvelles de l’atelier à Djougou",
+    "nw_hero_t": "Les nouvelles de l’atelier",
     "nw_hero_p": "Annonces, événements et moments de vie à AL HASHIM.",
     "nw_all": "Toutes",
     "nw_c_annonces": "Annonces",
     "nw_c_evenements": "Événements",
-    "nw_c_vie": "Vie du centre",
+    "nw_c_vie": "Vie de l’atelier",
     "nw_feat": "À la une",
     "nw_read": "Lire la suite",
     "nw_close": "Fermer",
@@ -33,13 +33,13 @@ ALH.i18n.extend({
     "nw_error": "Impossible de charger les actualités. Réessayez plus tard."
   },
   "en": {
-    "nw_meta_title": "News - AL HASHIM, the latest from the center in Djougou",
-    "nw_hero_t": "News from the center",
+    "nw_meta_title": "News - AL HASHIM, the latest from the workshop in Djougou",
+    "nw_hero_t": "News from the workshop",
     "nw_hero_p": "Announcements, events and everyday moments at AL HASHIM.",
     "nw_all": "All",
     "nw_c_annonces": "Announcements",
     "nw_c_evenements": "Events",
-    "nw_c_vie": "Life at the center",
+    "nw_c_vie": "Life at the workshop",
     "nw_feat": "Featured",
     "nw_read": "Read more",
     "nw_close": "Close",
@@ -48,13 +48,13 @@ ALH.i18n.extend({
     "nw_error": "Unable to load the news. Please try again later."
   },
   "ar": {
-    "nw_meta_title": "الأخبار - AL HASHIM، آخر أخبار المركز في جوغو",
-    "nw_hero_t": "أخبار المركز",
+    "nw_meta_title": "الأخبار - AL HASHIM، آخر أخبار الورشة في جوغو",
+    "nw_hero_t": "أخبار الورشة",
     "nw_hero_p": "إعلانات وفعاليات ولحظات من الحياة في AL HASHIM.",
     "nw_all": "الكل",
     "nw_c_annonces": "إعلانات",
     "nw_c_evenements": "فعاليات",
-    "nw_c_vie": "الحياة في المركز",
+    "nw_c_vie": "الحياة في الورشة",
     "nw_feat": "في الواجهة",
     "nw_read": "اقرأ المزيد",
     "nw_close": "إغلاق",
@@ -79,9 +79,9 @@ ALH.i18n.extend({
 
   /* Exemples affichés tant que ALH_NEWS_CSV est vide. A supprimer en branchant le Sheet. */
   var SAMPLE = [
-    { id: 'ex3', date: '2026-12-15', categorie: 'annonces', titre: '[Exemple] Titre d\'une annonce', resume: 'Ceci est un exemple d\'annonce. Les vraies actualités viendront du Google Sheet du centre.', contenu: 'Ceci est un exemple d\'annonce.\nLes vraies actualités seront ajoutées dans le Google Sheet du centre.', image: '', une: 'oui' },
-    { id: 'ex2', date: '2026-12-10', categorie: 'evenements', titre: '[Exemple] Titre d\'un événement', resume: 'Exemple d\'événement du centre, avec une date et un résumé court.', contenu: 'Exemple d\'événement du centre.\nLe texte complet s\'affiche dans cette fenêtre.', image: '', une: '' },
-    { id: 'ex1', date: '2026-12-05', categorie: 'vie', titre: '[Exemple] Un moment de vie au centre', resume: 'Exemple d\'actualité sur la vie des élèves au centre.', contenu: 'Exemple d\'actualité sur la vie des élèves au centre.', image: '', une: '' }
+    { id: 'ex3', date: '2026-12-15', categorie: 'annonces', titre: '[Exemple] Titre d\'une annonce', resume: 'Ceci est un exemple d\'annonce. Les vraies actualités viendront du Google Sheet de l’atelier.', contenu: 'Ceci est un exemple d\'annonce.\nLes vraies actualités seront ajoutées dans le Google Sheet de l’atelier.', image: '', une: 'oui' },
+    { id: 'ex2', date: '2026-12-10', categorie: 'evenements', titre: '[Exemple] Titre d\'un événement', resume: 'Exemple d\'événement de l’atelier, avec une date et un résumé court.', contenu: 'Exemple d\'événement de l’atelier.\nLe texte complet s\'affiche dans cette fenêtre.', image: '', une: '' },
+    { id: 'ex1', date: '2026-12-05', categorie: 'vie', titre: '[Exemple] Un moment de vie à l’atelier', resume: 'Exemple d\'actualité sur la vie des élèves à l’atelier.', contenu: 'Exemple d\'actualité sur la vie des élèves à l’atelier.', image: '', une: '' }
   ];
 
   var items = [], filter = 'all', lastFocus = null;

@@ -1,9 +1,9 @@
 /* ==========================================================
    AL HASHIM - apps-script.gs
    Reçoit le formulaire d'inscription du site, l'écrit dans
-   le Google Sheet et envoie un email au centre.
+   le Google Sheet et envoie un email à l’atelier.
 
-   INSTALLATION (compte Google du centre) :
+   INSTALLATION (compte Google de l’atelier) :
    1. Créer un Google Sheet nommé "Inscriptions AL HASHIM".
    2. Extensions > Apps Script, coller ce fichier en entier.
    3. Choisir la fonction "setup" et cliquer Exécuter
@@ -25,7 +25,7 @@
       déploiements > modifier > Nouvelle version.
    ========================================================== */
 
-var CENTER_EMAIL = 'dinetechnet@gmail.com';   /* TESTS : à remplacer par l'email du centre au passage en production */
+var CENTER_EMAIL = 'dinetechnet@gmail.com';   /* TESTS : à remplacer par l'email de l’atelier au passage en production */
 var SHEET_NAME = 'Inscriptions';
 var HEADERS = [
   'Date', 'Type', 'Nom élève', 'Prénom élève', 'Date de naissance', 'Sexe', 'Métier',
@@ -37,7 +37,8 @@ var METIERS = {
   graphisme: 'Graphisme et vidéo',
   electricite: 'Électricité et solaire',
   elevage: 'Élevage et maraîchage',
-  coiffure: 'Coiffure'
+  coiffure: 'Coiffure',
+  btp: 'BTP'
 };
 var TYPES = { nouvelle: 'Nouvelle inscription', reinscription: 'Réinscription' };
 var SEXES = { garcon: 'Garçon', fille: 'Fille' };
@@ -54,7 +55,7 @@ var GAL_SHEET = 'Galerie';
 var GAL_HEADERS = ['id', 'date', 'fileId', 'nom'];
 var GAL_FOLDER = 'Galerie AL HASHIM';
 
-var SUJETS = { inscription: 'Inscription', formations: 'Formations', visite: 'Visite du centre', autre: 'Autre' };
+var SUJETS = { inscription: 'Inscription', formations: 'Formations', visite: 'Visite de l’atelier', autre: 'Autre' };
 
 /* A lancer une seule fois pour préparer le Sheet */
 function setup() {
@@ -174,9 +175,9 @@ function doPost(e) {
       try {
         MailApp.sendEmail(r.email, 'AL HASHIM - Votre demande d\'inscription est bien reçue',
           'Bonjour,\n\nNous avons bien reçu la demande d\'inscription de ' + r.prenom + ' ' + r.nom +
-          ' (' + r.metier + ').\nLe centre vous contactera très bientôt pour la confirmer.\n\n' +
+          ' (' + r.metier + ').\nL’atelier vous contactera très bientôt pour la confirmer.\n\n' +
           'AL HASHIM - Atelier d\'apprentissage du Quran et des métiers\nQuartier Gah, Djougou, Bénin\n' +
-          'Tél : +229 97 59 39 57', { name: 'AL HASHIM' });
+          'Tél : +229 01 97 59 39 57', { name: 'AL HASHIM' });
       } catch (err) { /* l'accusé est facultatif */ }
     }
 
@@ -188,7 +189,7 @@ function doPost(e) {
   }
 }
 
-/* Message du formulaire de contact : écrit dans l'onglet Contacts et prévient le centre par email */
+/* Message du formulaire de contact : écrit dans l'onglet Contacts et prévient l’atelier par email */
 function handleContact_(d) {
   var r = {
     nom: clean_(d.nom, 100),

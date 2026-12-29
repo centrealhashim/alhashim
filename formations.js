@@ -1,8 +1,8 @@
 /* AL-HASHIM - formations.js : textes FR / EN / AR et filtres de la page Formations */
 ALH.i18n.extend({
   "fr": {
-    "fo_meta_title": "Nos formations - AL HASHIM, six métiers avec l'informatique à Djougou",
-    "fo_hero_t": "Six métiers pour construire votre avenir",
+    "fo_meta_title": "Nos formations - AL HASHIM, sept métiers avec l'informatique à Djougou",
+    "fo_hero_t": "Sept métiers pour construire votre avenir",
     "fo_hero_p": "Chaque formation associe un savoir-faire concret et l'informatique, dans un cadre fondé sur la culture islamique.",
     "fo_all": "Tous",
     "fo_learn": "Au programme",
@@ -26,13 +26,13 @@ ALH.i18n.extend({
     "fo_path_k": "Le parcours",
     "fo_path_t": "De l'inscription au métier",
     "st1_t": "Inscription",
-    "st1_p": "5 000 FCFA pour l'inscription ou la réinscription.",
+    "st1_p": "Inscription : 10 000 FCFA. Réinscription : 5 000 FCFA.",
     "st2_t": "Choix du métier",
-    "st2_p": "Un des six métiers, toujours associé à l'informatique.",
+    "st2_p": "Un des sept métiers, toujours associé à l'informatique.",
     "st3_t": "Les cours",
-    "st3_p": "Du dimanche au jeudi. Vendredi et samedi : repos.",
+    "st3_p": "Du samedi au jeudi. Vendredi : repos.",
     "st4_t": "Paiement en 3 tranches",
-    "st4_p": "120 000, 120 000 puis 110 000 FCFA.",
+    "st4_p": "150 000, 150 000 puis 100 000 FCFA.",
     "fm1_t": "Couture",
     "fm1_d": "Apprenez à coudre, créer des modèles et tenir votre propre atelier, avec l'appui des outils numériques.",
     "fm1_l1": "Prise de mesures et coupe",
@@ -77,8 +77,8 @@ ALH.i18n.extend({
     "fm6_o2": "Salon indépendant"
   },
   "en": {
-    "fo_meta_title": "Our programs - AL HASHIM, six trades with computing in Djougou",
-    "fo_hero_t": "Six trades to build your future",
+    "fo_meta_title": "Our programs - AL HASHIM, seven trades with computing in Djougou",
+    "fo_hero_t": "Seven trades to build your future",
     "fo_hero_p": "Each program combines a practical skill with computing, in a setting rooted in Islamic culture.",
     "fo_all": "All",
     "fo_learn": "What you learn",
@@ -102,13 +102,13 @@ ALH.i18n.extend({
     "fo_path_k": "The journey",
     "fo_path_t": "From enrollment to a trade",
     "st1_t": "Enrollment",
-    "st1_p": "5,000 FCFA for enrollment or re-enrollment.",
+    "st1_p": "Enrollment: 10,000 FCFA. Re-enrollment: 5,000 FCFA.",
     "st2_t": "Choosing a trade",
-    "st2_p": "One of six trades, always paired with computing.",
+    "st2_p": "One of seven trades, always paired with computing.",
     "st3_t": "Classes",
-    "st3_p": "Sunday to Thursday. Friday and Saturday: rest.",
+    "st3_p": "Saturday to Thursday. Friday: rest.",
     "st4_t": "Payment in 3 installments",
-    "st4_p": "120,000, 120,000 then 110,000 FCFA.",
+    "st4_p": "150,000, 150,000 then 100,000 FCFA.",
     "fm1_t": "Sewing",
     "fm1_d": "Learn to sew, create patterns and run your own workshop, supported by digital tools.",
     "fm1_l1": "Taking measurements and cutting",
@@ -153,8 +153,8 @@ ALH.i18n.extend({
     "fm6_o2": "Independent salon"
   },
   "ar": {
-    "fo_meta_title": "تكويناتنا - الهاشم، ست حرف مع الإعلام الآلي في جوغو",
-    "fo_hero_t": "ست حرف لبناء مستقبلك",
+    "fo_meta_title": "تكويناتنا - الهاشم، سبع حرف مع الإعلام الآلي في جوغو",
+    "fo_hero_t": "سبع حرف لبناء مستقبلك",
     "fo_hero_p": "كل تكوين يجمع بين مهارة عملية والإعلام الآلي، في إطار قائم على الثقافة الإسلامية.",
     "fo_all": "الكل",
     "fo_learn": "ما ستتعلمه",
@@ -178,13 +178,13 @@ ALH.i18n.extend({
     "fo_path_k": "المسار",
     "fo_path_t": "من التسجيل إلى الحرفة",
     "st1_t": "التسجيل",
-    "st1_p": "5000 فرنك للتسجيل أو إعادة التسجيل.",
+    "st1_p": "التسجيل: 10000 فرنك. إعادة التسجيل: 5000 فرنك.",
     "st2_t": "اختيار الحرفة",
-    "st2_p": "إحدى الحرف الست، دائماً مع الإعلام الآلي.",
+    "st2_p": "إحدى الحرف السبع، دائماً مع الإعلام الآلي.",
     "st3_t": "الدروس",
-    "st3_p": "من الأحد إلى الخميس. الجمعة والسبت: راحة.",
+    "st3_p": "من السبت إلى الخميس. الجمعة: راحة.",
     "st4_t": "الدفع على 3 دفعات",
-    "st4_p": "120000 ثم 120000 ثم 110000 فرنك.",
+    "st4_p": "150000 ثم 150000 ثم 100000 فرنك.",
     "fm1_t": "الخياطة",
     "fm1_d": "تعلّم الخياطة وإنشاء النماذج وإدارة ورشتك الخاصة بدعم من الأدوات الرقمية.",
     "fm1_l1": "أخذ المقاسات والقص",
@@ -254,3 +254,34 @@ ALH.i18n.extend({
   var h = (location.hash || '').match(/^#metier-(\d)$/);
   if (h) setTimeout(function () { show(h[1]); }, 400);
 })();
+
+/* Ajouts du 29/12/2026 */
+ALH.i18n.extend({
+  "fr": {
+    "fm7_t": "BTP",
+    "fm7_d": "Apprenez les métiers du bâtiment et des travaux publics, avec l’informatique en appui.",
+    "fm7_l1": "Bases de la maçonnerie",
+    "fm7_l2": "Lecture de plans",
+    "fm7_l3": "Sécurité sur les chantiers",
+    "fm7_o1": "Maçon ou ouvrier qualifié",
+    "fm7_o2": "Travail sur les chantiers"
+  },
+  "en": {
+    "fm7_t": "Construction",
+    "fm7_d": "Learn the building and public works trades, supported by computing.",
+    "fm7_l1": "Masonry basics",
+    "fm7_l2": "Reading plans",
+    "fm7_l3": "Site safety",
+    "fm7_o1": "Mason or skilled worker",
+    "fm7_o2": "Work on construction sites"
+  },
+  "ar": {
+    "fm7_t": "البناء والأشغال العمومية",
+    "fm7_d": "تعلّم مهن البناء والأشغال العمومية مع الإعلام الآلي.",
+    "fm7_l1": "أساسيات البناء",
+    "fm7_l2": "قراءة المخططات",
+    "fm7_l3": "السلامة في الورشات",
+    "fm7_o1": "بنّاء أو عامل مؤهل",
+    "fm7_o2": "العمل في مواقع البناء"
+  }
+});

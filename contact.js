@@ -3,12 +3,12 @@
 /* Même URL que dans inscription.js (application Web Google Apps Script, finit par /exec).
    Tant qu'elle n'est pas renseignée, le message se termine par un WhatsApp pré-rempli. */
 var ALH_CONTACT_ENDPOINT = "https://script.google.com/macros/s/AKfycbyvtG1OFTSaOj5uRpZ01DM87MVAgAXaRM9T92Gc_2X5qoTMHIpTCpMuBTEhrRMT0lM-KA/exec";
-var ALH_CONTACT_WA = "22997593957";
+var ALH_CONTACT_WA = "2290197593957";
 
 ALH.i18n.extend({
   "fr": {
     "ct_meta_title": "Contact - AL HASHIM, nous joindre à Djougou",
-    "ct_hero_t": "Contactez le centre",
+    "ct_hero_t": "Contactez l’atelier",
     "ct_hero_p": "Une question sur les formations, l'inscription ou une visite ? Écrivez-nous ou appelez-nous.",
     "ct_wa_t": "WhatsApp",
     "ct_wa_p": "La façon la plus rapide de nous joindre.",
@@ -23,7 +23,7 @@ ALH.i18n.extend({
     "ct_s_ph": "Choisir un sujet",
     "ct_s1": "Inscription",
     "ct_s2": "Formations",
-    "ct_s3": "Visite du centre",
+    "ct_s3": "Visite de l’atelier",
     "ct_s4": "Autre",
     "ct_l_msg": "Message",
     "ct_send": "Envoyer le message",
@@ -35,20 +35,20 @@ ALH.i18n.extend({
     "ct_ok_t": "Message envoyé",
     "ct_ok_p": "Merci. Nous vous répondrons très bientôt.",
     "ct_ok_wa_t": "Dernière étape",
-    "ct_ok_wa_p": "Votre message est prêt sur WhatsApp. Il suffit de l'envoyer au centre pour terminer.",
+    "ct_ok_wa_p": "Votre message est prêt sur WhatsApp. Il suffit de l'envoyer à l’atelier pour terminer.",
     "ct_ok_wa_b": "Ouvrir WhatsApp",
     "ct_again": "Nouveau message",
     "ct_map_t": "Nous trouver",
     "ct_route": "Itinéraire",
     "ct_hours_t": "Horaires d'accueil",
-    "ct_h1": "Dimanche au jeudi",
+    "ct_h1": "Samedi au jeudi",
     "ct_h1v": "08h00 - 17h00",
-    "ct_h2": "Vendredi et samedi",
+    "ct_h2": "Vendredi",
     "ct_h2v": "Fermé"
   },
   "en": {
     "ct_meta_title": "Contact - AL HASHIM, get in touch in Djougou",
-    "ct_hero_t": "Contact the center",
+    "ct_hero_t": "Contact the workshop",
     "ct_hero_p": "A question about programs, enrollment or a visit? Write to us or call us.",
     "ct_wa_t": "WhatsApp",
     "ct_wa_p": "The fastest way to reach us.",
@@ -63,7 +63,7 @@ ALH.i18n.extend({
     "ct_s_ph": "Choose a subject",
     "ct_s1": "Enrollment",
     "ct_s2": "Programs",
-    "ct_s3": "Visit the center",
+    "ct_s3": "Visit the workshop",
     "ct_s4": "Other",
     "ct_l_msg": "Message",
     "ct_send": "Send message",
@@ -75,20 +75,20 @@ ALH.i18n.extend({
     "ct_ok_t": "Message sent",
     "ct_ok_p": "Thank you. We will reply very soon.",
     "ct_ok_wa_t": "Last step",
-    "ct_ok_wa_p": "Your message is ready on WhatsApp. Just send it to the center to finish.",
+    "ct_ok_wa_p": "Your message is ready on WhatsApp. Just send it to the workshop to finish.",
     "ct_ok_wa_b": "Open WhatsApp",
     "ct_again": "New message",
     "ct_map_t": "Find us",
     "ct_route": "Directions",
     "ct_hours_t": "Opening hours",
-    "ct_h1": "Sunday to Thursday",
+    "ct_h1": "Saturday to Thursday",
     "ct_h1v": "8:00 AM - 5:00 PM",
-    "ct_h2": "Friday and Saturday",
+    "ct_h2": "Friday",
     "ct_h2v": "Closed"
   },
   "ar": {
     "ct_meta_title": "اتصل بنا - AL HASHIM، تواصل معنا في جوغو",
-    "ct_hero_t": "تواصل مع المركز",
+    "ct_hero_t": "تواصل مع الورشة",
     "ct_hero_p": "سؤال عن التكوينات أو التسجيل أو زيارة؟ راسلنا أو اتصل بنا.",
     "ct_wa_t": "واتساب",
     "ct_wa_p": "أسرع طريقة للتواصل معنا.",
@@ -103,7 +103,7 @@ ALH.i18n.extend({
     "ct_s_ph": "اختر موضوعًا",
     "ct_s1": "التسجيل",
     "ct_s2": "التكوينات",
-    "ct_s3": "زيارة المركز",
+    "ct_s3": "زيارة الورشة",
     "ct_s4": "أخرى",
     "ct_l_msg": "الرسالة",
     "ct_send": "إرسال الرسالة",
@@ -115,15 +115,15 @@ ALH.i18n.extend({
     "ct_ok_t": "تم إرسال الرسالة",
     "ct_ok_p": "شكرًا لك. سنرد عليك قريبًا جدًا.",
     "ct_ok_wa_t": "الخطوة الأخيرة",
-    "ct_ok_wa_p": "رسالتك جاهزة على واتساب. يكفي إرسالها إلى المركز لإنهاء العملية.",
+    "ct_ok_wa_p": "رسالتك جاهزة على واتساب. يكفي إرسالها إلى الورشة لإنهاء العملية.",
     "ct_ok_wa_b": "فتح واتساب",
     "ct_again": "رسالة جديدة",
     "ct_map_t": "موقعنا",
     "ct_route": "الاتجاهات",
     "ct_hours_t": "أوقات الاستقبال",
-    "ct_h1": "من الأحد إلى الخميس",
+    "ct_h1": "من السبت إلى الخميس",
     "ct_h1v": "08:00 - 17:00",
-    "ct_h2": "الجمعة والسبت",
+    "ct_h2": "الجمعة",
     "ct_h2v": "مغلق"
   }
 });
@@ -141,7 +141,7 @@ ALH.i18n.extend({
   var btn = document.getElementById('ctBtn');
   var started = Date.now();
   var LAST = 'alh_ct_last';
-  var SUJETS = { inscription: 'Inscription', formations: 'Formations', visite: 'Visite du centre', autre: 'Autre' };
+  var SUJETS = { inscription: 'Inscription', formations: 'Formations', visite: 'Visite de l’atelier', autre: 'Autre' };
 
   function t(k) { return ALH.i18n.t(k); }
   function val(n) { var el = form.elements[n]; return el ? String(el.value || '').trim() : ''; }
@@ -235,4 +235,36 @@ ALH.i18n.extend({
     form.hidden = false;
     form.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
+})();
+
+/* Ajouts du 29/12/2026 */
+ALH.i18n.extend({
+  "fr": {
+    "ct_open": "Ouvert",
+    "ct_closed": "Fermé"
+  },
+  "en": {
+    "ct_open": "Open",
+    "ct_closed": "Closed"
+  },
+  "ar": {
+    "ct_open": "مفتوح الآن",
+    "ct_closed": "مغلق الآن"
+  }
+});
+
+/* Badge Ouvert / Fermé, à l'heure du Bénin : samedi au jeudi, 08h00 - 17h00 */
+(function () {
+  var el = document.getElementById('openBadge');
+  if (!el) return;
+  function update() {
+    var now = new Date(Date.now() + 3600000);   /* Bénin = UTC+1, sans heure d'été */
+    var open = now.getUTCDay() !== 5 && now.getUTCHours() >= 8 && now.getUTCHours() < 17;
+    el.hidden = false;
+    el.classList.toggle('is-open', open);
+    el.querySelector('b').textContent = ALH.i18n.t(open ? 'ct_open' : 'ct_closed');
+  }
+  document.addEventListener('langchange', update);
+  setInterval(update, 30000);
+  update();
 })();

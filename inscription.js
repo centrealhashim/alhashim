@@ -3,13 +3,13 @@
 /* URL de l'application Web Google Apps Script (finit par /exec).
    Tant qu'elle n'est pas renseignée, le formulaire se termine par un message WhatsApp pré-rempli. */
 var ALH_ENDPOINT = "https://script.google.com/macros/s/AKfycbyvtG1OFTSaOj5uRpZ01DM87MVAgAXaRM9T92Gc_2X5qoTMHIpTCpMuBTEhrRMT0lM-KA/exec";
-var ALH_WHATSAPP = "22997593957";
+var ALH_WHATSAPP = "2290197593957";
 
 ALH.i18n.extend({
   "fr": {
     "ins_meta_title": "Inscription - AL HASHIM, inscrire votre enfant à Djougou",
-    "ins_hero_t": "Inscrivez votre enfant au centre",
-    "ins_hero_p": "Remplissez le formulaire. Le centre vous recontacte pour confirmer l'inscription.",
+    "ins_hero_t": "Inscrivez votre enfant à l’atelier",
+    "ins_hero_p": "Remplissez le formulaire. L’atelier vous recontacte pour confirmer l'inscription.",
     "ins_form_t": "Formulaire d'inscription",
     "ins_form_p": "Les champs marqués d'une étoile sont obligatoires.",
     "ins_sec_stu": "L'élève",
@@ -40,7 +40,7 @@ ALH.i18n.extend({
     "ins_opt": "(facultatif)",
     "ins_l_msg": "Message",
     "ins_ph_msg": "Une question ou une précision ?",
-    "ins_consent": "J'accepte que le centre me contacte au sujet de cette inscription.",
+    "ins_consent": "J'accepte que l’atelier me contacte au sujet de cette inscription.",
     "ins_send": "Envoyer l'inscription",
     "ins_sending": "Envoi en cours...",
     "ins_err_req": "Ce champ est obligatoire.",
@@ -51,23 +51,23 @@ ALH.i18n.extend({
     "ins_err_send": "L'envoi a échoué. Réessayez, ou contactez-nous sur WhatsApp.",
     "ins_err_wait": "Veuillez patienter quelques secondes avant un nouvel envoi.",
     "ins_ok_t": "Inscription envoyée",
-    "ins_ok_p": "Merci. Le centre vous contactera très bientôt pour confirmer l'inscription.",
+    "ins_ok_p": "Merci. L’atelier vous contactera très bientôt pour confirmer l'inscription.",
     "ins_ok_wa_t": "Dernière étape",
-    "ins_ok_wa_p": "Votre message est prêt sur WhatsApp. Il suffit de l'envoyer au centre pour terminer.",
+    "ins_ok_wa_p": "Votre message est prêt sur WhatsApp. Il suffit de l'envoyer à l’atelier pour terminer.",
     "ins_ok_wa_b": "Ouvrir WhatsApp",
     "ins_again": "Nouvelle inscription",
     "ins_aside_t": "Bon à savoir",
-    "ins_i1": "Inscription et réinscription : 5 000 FCFA.",
-    "ins_i2": "350 000 FCFA par an, en 3 tranches : 120 000, 120 000 puis 110 000 FCFA.",
+    "ins_i1": "Inscription : 10 000 FCFA. Réinscription : 5 000 FCFA.",
+    "ins_i2": "400 000 FCFA par an, en 3 tranches : 150 000, 150 000 puis 100 000 FCFA.",
     "ins_i3": "Hébergement, repas, assurance et 3 uniformes inclus.",
-    "ins_i4": "Cours du dimanche au jeudi, repos le vendredi et le samedi.",
+    "ins_i4": "Cours du samedi au jeudi, repos le vendredi.",
     "ins_contact_t": "Une question ?",
     "ins_contact_p": "Écrivez-nous ou passez nous voir à Gah, Djougou."
   },
   "en": {
     "ins_meta_title": "Enrollment - AL HASHIM, enroll your child in Djougou",
-    "ins_hero_t": "Enroll your child at the center",
-    "ins_hero_p": "Fill in the form. The center will contact you to confirm the enrollment.",
+    "ins_hero_t": "Enroll your child at the workshop",
+    "ins_hero_p": "Fill in the form. The workshop will contact you to confirm the enrollment.",
     "ins_form_t": "Enrollment form",
     "ins_form_p": "Fields marked with a star are required.",
     "ins_sec_stu": "The student",
@@ -98,7 +98,7 @@ ALH.i18n.extend({
     "ins_opt": "(optional)",
     "ins_l_msg": "Message",
     "ins_ph_msg": "A question or a detail?",
-    "ins_consent": "I agree that the center may contact me about this enrollment.",
+    "ins_consent": "I agree that the workshop may contact me about this enrollment.",
     "ins_send": "Send enrollment",
     "ins_sending": "Sending...",
     "ins_err_req": "This field is required.",
@@ -109,23 +109,23 @@ ALH.i18n.extend({
     "ins_err_send": "Sending failed. Please try again, or contact us on WhatsApp.",
     "ins_err_wait": "Please wait a few seconds before sending again.",
     "ins_ok_t": "Enrollment sent",
-    "ins_ok_p": "Thank you. The center will contact you very soon to confirm the enrollment.",
+    "ins_ok_p": "Thank you. The workshop will contact you very soon to confirm the enrollment.",
     "ins_ok_wa_t": "Last step",
-    "ins_ok_wa_p": "Your message is ready on WhatsApp. Just send it to the center to finish.",
+    "ins_ok_wa_p": "Your message is ready on WhatsApp. Just send it to the workshop to finish.",
     "ins_ok_wa_b": "Open WhatsApp",
     "ins_again": "New enrollment",
     "ins_aside_t": "Good to know",
-    "ins_i1": "Enrollment and re-enrollment: 5,000 FCFA.",
-    "ins_i2": "350,000 FCFA per year, in 3 installments: 120,000, 120,000 then 110,000 FCFA.",
+    "ins_i1": "Enrollment: 10,000 FCFA. Re-enrollment: 5,000 FCFA.",
+    "ins_i2": "400,000 FCFA per year, in 3 installments: 150,000, 150,000 then 100,000 FCFA.",
     "ins_i3": "Accommodation, meals, insurance and 3 uniforms included.",
-    "ins_i4": "Classes Sunday to Thursday, rest on Friday and Saturday.",
+    "ins_i4": "Classes Saturday to Thursday, rest on Friday.",
     "ins_contact_t": "A question?",
     "ins_contact_p": "Write to us or visit us in Gah, Djougou."
   },
   "ar": {
     "ins_meta_title": "التسجيل - AL HASHIM، سجّل طفلك في جوغو",
-    "ins_hero_t": "سجّل طفلك في المركز",
-    "ins_hero_p": "املأ الاستمارة وسيتصل بك المركز لتأكيد التسجيل.",
+    "ins_hero_t": "سجّل طفلك في الورشة",
+    "ins_hero_p": "املأ الاستمارة وستتصل بك الورشة لتأكيد التسجيل.",
     "ins_form_t": "استمارة التسجيل",
     "ins_form_p": "الحقول المعلَّمة بنجمة إلزامية.",
     "ins_sec_stu": "التلميذ",
@@ -156,7 +156,7 @@ ALH.i18n.extend({
     "ins_opt": "(اختياري)",
     "ins_l_msg": "رسالة",
     "ins_ph_msg": "سؤال أو توضيح؟",
-    "ins_consent": "أوافق على أن يتصل بي المركز بخصوص هذا التسجيل.",
+    "ins_consent": "أوافق على أن تتصل بي الورشة بخصوص هذا التسجيل.",
     "ins_send": "إرسال التسجيل",
     "ins_sending": "جارٍ الإرسال...",
     "ins_err_req": "هذا الحقل إلزامي.",
@@ -167,16 +167,16 @@ ALH.i18n.extend({
     "ins_err_send": "فشل الإرسال. أعد المحاولة أو تواصل معنا عبر واتساب.",
     "ins_err_wait": "يرجى الانتظار بضع ثوانٍ قبل إرسال جديد.",
     "ins_ok_t": "تم إرسال التسجيل",
-    "ins_ok_p": "شكرًا لك. سيتصل بك المركز قريبًا جدًا لتأكيد التسجيل.",
+    "ins_ok_p": "شكرًا لك. ستتصل بك الورشة قريبًا جدًا لتأكيد التسجيل.",
     "ins_ok_wa_t": "الخطوة الأخيرة",
-    "ins_ok_wa_p": "رسالتك جاهزة على واتساب. يكفي إرسالها إلى المركز لإنهاء التسجيل.",
+    "ins_ok_wa_p": "رسالتك جاهزة على واتساب. يكفي إرسالها إلى الورشة لإنهاء التسجيل.",
     "ins_ok_wa_b": "فتح واتساب",
     "ins_again": "تسجيل جديد",
     "ins_aside_t": "معلومات مفيدة",
-    "ins_i1": "التسجيل وإعادة التسجيل: 5 000 فرنك.",
-    "ins_i2": "350 000 فرنك في السنة على 3 أقساط: 120 000 و120 000 ثم 110 000 فرنك.",
+    "ins_i1": "التسجيل: 10 000 فرنك. إعادة التسجيل: 5 000 فرنك.",
+    "ins_i2": "400 000 فرنك في السنة على 3 أقساط: 150 000 و120 000 ثم 100 000 فرنك.",
     "ins_i3": "الإيواء والوجبات والتأمين و3 بزّات مدرسية مشمولة.",
-    "ins_i4": "الدروس من الأحد إلى الخميس، والراحة يوم الجمعة والسبت.",
+    "ins_i4": "الدروس من السبت إلى الخميس، والراحة يوم الجمعة.",
     "ins_contact_t": "هل لديك سؤال؟",
     "ins_contact_p": "راسلنا أو زرنا في حي غاه، جوغو."
   }
@@ -330,3 +330,16 @@ ALH.i18n.extend({
     form.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 })();
+
+/* Ajouts du 29/12/2026 */
+ALH.i18n.extend({
+  "fr": {
+    "ins_m7": "BTP"
+  },
+  "en": {
+    "ins_m7": "Construction"
+  },
+  "ar": {
+    "ins_m7": "البناء والأشغال العمومية"
+  }
+});
