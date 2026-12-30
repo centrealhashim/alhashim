@@ -128,8 +128,8 @@ ALH.i18n.extend({
     ab_hero_p: "تعرّف على من نحن، ولماذا وُجدنا، وإلى أين نريد أن نصل.",
     ab_stat_4: "مهارات على المدى القريب",
     ab_hist_k: "قصتنا", ab_hist_t: "وُلد من قناعة، ومفتوح للجميع",
-    ab_hist_p1: "تأسست ورشة الهاشم سنة 2022 في جوغو، بحي غاه. وُلد من ملاحظة تشترك فيها كثير من الأسر: أطفال كثيرون يفشلون أو يتركون الدراسة، وخريجون كثيرون بلا عمل ولا تكوين.",
-    ab_hist_p2: "أردنا تقديم حلول سريعة ومُرضية: ورشة يتعلم فيها الطفل القرآن، وتُنمّى فيه روح النقد، ويخرج منه وفي يده حرفة حقيقية.",
+    ab_hist_p1: "تأسست ورشة الهاشم سنة 2022 في جوغو، بحي غاه. وقد وُلدت من ملاحظة تشترك فيها كثير من الأسر: أطفال كثيرون يفشلون أو يتركون الدراسة، وخريجون كثيرون بلا عمل ولا تكوين.",
+    ab_hist_p2: "أردنا تقديم حلول سريعة ومُرضية: ورشة يتعلم فيها الطفل القرآن، وتُنمّى فيه روح النقد، ويخرج منها وفي يده حرفة حقيقية.",
     ab_chip1: "جوغو، حي غاه", ab_chip2: "تعليم إسلامي", ab_chip3: "مفتوح للجميع", ab_badge: "سنة الميلاد",
     ab_prob_k: "الواقع", ab_prob_t: "خمس ملاحظات وجواب واحد", ab_prob_h: "ما نلاحظه",
     ab_prob_1: "الفشل والتسرب المدرسي في تزايد منذ سنوات، لأسباب متعددة.",
@@ -180,7 +180,7 @@ ALH.i18n.extend({
     faq2_q: "في أي أيام تُقام الدروس؟", faq2_a: "من السبت إلى الخميس. الجمعة يوم راحة.",
     faq3_q: "ماذا يشمل التكوين؟", faq3_a: "ثلاث بدلات مدرسية والإيواء والإطعام والتأمين الصحي طوال فترة الإقامة في الورشة.",
     faq4_q: "كم تبلغ تكلفة التكوين؟", faq4_a: "10000 فرنك للتسجيل (5000 فرنك لإعادة التسجيل)، ثم 400000 فرنك سنوياً تُدفع على ثلاث دفعات: 150000 و120000 و110000 فرنك.",
-    faq5_q: "أين يقع الورشة؟", faq5_a: "في جوغو، حي غاه. اتصل على الرقم 01 97 59 39 57 229+."
+    faq5_q: "أين تقع الورشة؟", faq5_a: "في جوغو، حي غاه. اتصل على الرقم 01 97 59 39 57 229+."
   }
 });
 
@@ -190,7 +190,7 @@ ALH.i18n.extend({
     "ab_prob_4": "Des enfants dont l’éducation souffre de la séparation de leurs parents.",
     "ab_prob_5": "Des enfants laissés sans suivi pendant les voyages de leurs parents.",
     "ab_resp_p2": "AL HASHIM leur offre un internat : un cadre stable, avec un encadrement et un suivi permanents, pour que leur éducation ne s’interrompe pas.",
-    "ab_peace": "Un Islam de paix, qui enseigne la tolérance et rejette toute violence.",
+    "rel_6": "Transmettre un Islam de paix, qui enseigne la tolérance et rejette toute violence",
     "sk9_t": "BTP",
     "sk9_p": "Bâtiment et travaux publics"
   },
@@ -198,7 +198,7 @@ ALH.i18n.extend({
     "ab_prob_4": "Children whose education suffers from their parents’ separation.",
     "ab_prob_5": "Children left without follow-up while their parents are away travelling.",
     "ab_resp_p2": "AL HASHIM offers them boarding: a stable setting with constant supervision and follow-up, so their education is never interrupted.",
-    "ab_peace": "A peaceful Islam that teaches tolerance and rejects all violence.",
+    "rel_6": "Pass on a peaceful Islam that teaches tolerance and rejects all violence",
     "sk9_t": "Construction",
     "sk9_p": "Building and public works"
   },
@@ -206,7 +206,7 @@ ALH.i18n.extend({
     "ab_prob_4": "أطفال يتأثر تعليمهم بانفصال الوالدين.",
     "ab_prob_5": "أطفال يُتركون دون متابعة أثناء سفر الوالدين.",
     "ab_resp_p2": "توفر لهم ورشة الهاشم إقامة داخلية: بيئة مستقرة مع تأطير ومتابعة دائمين، حتى لا ينقطع تعليمهم.",
-    "ab_peace": "إسلام سلمي يعلّم التسامح ويرفض كل أشكال العنف.",
+    "rel_6": "ترسيخ إسلام السلام الذي يعلّم التسامح وينبذ كل أشكال العنف",
     "sk9_t": "البناء",
     "sk9_p": "البناء والأشغال العمومية"
   }
