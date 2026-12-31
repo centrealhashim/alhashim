@@ -102,7 +102,7 @@ ALH.i18n.extend({
 /* ---------- Galerie photos ---------- */
 
 /* URL du script Google : permet d'afficher aussi les photos ajoutées depuis la page admin */
-var ALH_GALLERY_URL = "https://script.google.com/macros/s/AKfycbyvtG1OFTSaOj5uRpZ01DM87MVAgAXaRM9T92Gc_2X5qoTMHIpTCpMuBTEhrRMT0lM-KA/exec";
+var ALH_GALLERY_URL = "https://script.google.com/macros/s/AKfycbxtDmJo6ohrnvhZL7exdSyYG0D7yhU8rz_Pe2evL2EqdVJc6G3iAS1gyBRb0g-oOKly/exec";
 
 ALH.i18n.extend({
   "fr": { "vc_gal_p": "Les moments de vie à l’atelier.", "vc_gal_more": "Voir plus de photos", "vc_lb_photo": "Photo de l’atelier AL HASHIM", "vc_lb_close": "Fermer", "vc_lb_prev": "Photo précédente", "vc_lb_next": "Photo suivante" },
